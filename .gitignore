@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# Runtime state and logs (never committed)
+state/*.json
+state/*.jsonl
+logs/*.log
+logs/*.jsonl
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
